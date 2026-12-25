@@ -40,7 +40,7 @@ const requiredStylesheets = () => {
       const target = resolve(dirname(file), specifier);
       const component = relative(components, target).split(sep)[0] ?? '';
       if (
-        target.endsWith('.module.mjs') &&
+        target.endsWith('.module.css.mjs') &&
         existsSync(join(mantine, 'styles', `${component}.css`))
       ) {
         stylesheets.add(component);
